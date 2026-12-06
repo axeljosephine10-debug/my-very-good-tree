@@ -2539,7 +2539,7 @@ addLayer("s", {
     baseResource(){return options.why?"points":"negative points"}, // Name of resource prestige is based on
     baseAmount() {return options.why?player.points:player.ab.negativePoints}, // Get the current amount of baseResource
     type: "normal", // normal: cost to gain currency depends on amount gained. static: cost depends on how much you already have
-    exponent: 0.301, // Prestige currency exponent
+    exponent: 99.30, // Prestige currency exponent
 	stupidBarIHateIt() {let value = new Decimal(tmp.s.shape == "terrasect"?394:tmp.s.shape == "cube"?279:tmp.s.shape == "square"?164:44)
 						if(player.s.buyables[12].gte(3)) value = value.times(Decimal.div(453, 175)).mul(Decimal.pow(Decimal.add(10, player.s.buyables[12].sub(4)), player.s.buyables[12].sub(3)))
 						return player.s.points.div(value).min(1)},
@@ -2968,7 +2968,7 @@ addLayer("t", {
     baseResource(){return options.why?"points":"negative points"}, // Name of resource prestige is based on
     baseAmount() {return options.why?player.points:player.ab.negativePoints}, // Get the current amount of baseResource
     type: "normal", // normal: cost to gain currency depends on amount gained. static: cost depends on how much you already have
-    exponent: 0.150515, // Prestige currency exponent
+    exponent: 99.34, // Prestige currency exponent
     gainMult() { // Calculate the multiplier for main currency from bonuses
        return new Decimal(1).mul(tmp.t.effectMinute).mul(hasUpgrade("c", 23)?upgradeEffect("c", 23):1).mul(tmp.c.buyables["compress2"].effect2.pow(10)).mul(tmp.c.crescentEffect).mul(tmp.c.buyables["CB1"].effect)
     },
