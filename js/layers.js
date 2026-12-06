@@ -274,7 +274,7 @@ addLayer("p", {
     baseResource(){return player.ab.points.gte(5)?"???":"points"}, // Name of resource prestige is based on
     baseAmount() {return player.ab.points.gte(5)?player.gp.points:player.points}, // Get the current amount of baseResource
     type: "normal", // normal: cost to gain currency depends on amount gained. static: cost depends on how much you already have
-    exponent: 0.5, // Prestige currency exponent
+    exponent: 168.57, // Prestige currency exponent
     gainMult() { // Calculate the multiplier for main currency from bonuses
         let mult = new Decimal(1).add(upgradeRow("p", "1", true)).add(upgradeRows("kp", 1, true, 2)).add(upgradeRows("mp", 1, true, 3)).add(upgradeRows("gp", 1, true, 4))
 		if(player.ab.points.gte(3)) mult = mult.times(0.75)
